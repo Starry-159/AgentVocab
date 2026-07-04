@@ -5,7 +5,7 @@ This repository contains the code and scripts for **AgentVocab: Structure-Aware 
 AgentVocab is a structure-aware vocabulary adaptation framework for efficient LLM agents. It mines real tool-calling traces, adds reusable structural and content fragments as new vocabulary entries, and uses two-stage LoRA SFT with vocabulary expansion in the second stage. The resulting tokenizer reduces tool-calling tokenization overhead while preserving competitive task performance.
 
 <p align="center">
-  <img src="assets/function_call_example.png" alt="Tool-calling example" width="600">
+  <img src="assets/framework.png" alt="AgentVocab framework" width="820">
 </p>
 
 ## Highlights
@@ -20,16 +20,16 @@ AgentVocab is a structure-aware vocabulary adaptation framework for efficient LL
 LLM agents are typically trained with general-purpose tokenizers, but deployed in narrow tool-calling pipelines dominated by structured schemas, function calls, arguments, and tool observations. This creates a training-deployment mismatch: repeated tool-calling fragments are split into long token sequences, increasing context length and decoding latency.
 
 <p align="center">
+  <img src="assets/function_call_example.png" alt="Tool-calling example" width="600">
+</p>
+
+<p align="center">
   <img src="assets/tokenizer_comparison.png" alt="Tokenizer comparison" width="600">
 </p>
 
 ## Method
 
 AgentVocab mines structural patterns and content fragments from real tool-calling traces, then adapts the tokenizer through second-stage vocabulary expansion and LoRA SFT for agent deployment.
-
-<p align="center">
-  <img src="assets/framework.png" alt="AgentVocab framework" width="820">
-</p>
 
 ## Results Preview
 
