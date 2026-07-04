@@ -1,0 +1,13 @@
+pandas
+pyarrow
+openpyxl
+
+# EvalScope may depend on the deprecated "dotenv" distribution name.
+# Pin to the wheel release to avoid building the old dotenv==0.0.5 source package.
+dotenv==0.9.9
+
+# ms-swift depends on dacite with a loose constraint; pin it to keep pip's resolver shallow.
+dacite==1.9.1
+
+# SWIFT 3.x is required. AgentVocab uses APIs that are not available in SWIFT 4.x.
+ms-swift[all]==3.12.6
